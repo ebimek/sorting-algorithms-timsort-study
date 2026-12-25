@@ -1,0 +1,9 @@
+Average sort time in seconds at n = 5000
+
+Algorithm                     random          sorted        reversed   nearly sorted
+------------------------------------------------------------------------------------
+Insertion sort              0.362757        0.000330        0.745861        0.011484
+Merge sort                  0.007638        0.004614        0.004837        0.006374
+Quicksort                   0.005729        0.004270        0.004354        0.003892
+Heap sort                   0.010212        0.010843        0.010210        0.010285
+Timsort (built-in)          0.000399        0.000023        0.000051        0.000053

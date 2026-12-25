@@ -1,0 +1,81 @@
+dataset,algorithm,n,avg_seconds
+random,Insertion sort,500,0.003039
+random,Insertion sort,1000,0.011505
+random,Insertion sort,2000,0.051145
+random,Insertion sort,5000,0.362757
+random,Merge sort,500,0.000466
+random,Merge sort,1000,0.001044
+random,Merge sort,2000,0.002452
+random,Merge sort,5000,0.007638
+random,Quicksort,500,0.000385
+random,Quicksort,1000,0.000969
+random,Quicksort,2000,0.002065
+random,Quicksort,5000,0.005729
+random,Heap sort,500,0.000569
+random,Heap sort,1000,0.001414
+random,Heap sort,2000,0.003145
+random,Heap sort,5000,0.010212
+random,Timsort (built-in),500,0.000015
+random,Timsort (built-in),1000,0.000046
+random,Timsort (built-in),2000,0.000132
+random,Timsort (built-in),5000,0.000399
+sorted,Insertion sort,500,0.000036
+sorted,Insertion sort,1000,0.000061
+sorted,Insertion sort,2000,0.000130
+sorted,Insertion sort,5000,0.000330
+sorted,Merge sort,500,0.000337
+sorted,Merge sort,1000,0.000843
+sorted,Merge sort,2000,0.001571
+sorted,Merge sort,5000,0.004614
+sorted,Quicksort,500,0.000261
+sorted,Quicksort,1000,0.000545
+sorted,Quicksort,2000,0.001204
+sorted,Quicksort,5000,0.004270
+sorted,Heap sort,500,0.000591
+sorted,Heap sort,1000,0.001591
+sorted,Heap sort,2000,0.003353
+sorted,Heap sort,5000,0.010843
+sorted,Timsort (built-in),500,0.000002
+sorted,Timsort (built-in),1000,0.000004
+sorted,Timsort (built-in),2000,0.000008
+sorted,Timsort (built-in),5000,0.000023
+reversed,Insertion sort,500,0.005567
+reversed,Insertion sort,1000,0.026248
+reversed,Insertion sort,2000,0.102462
+reversed,Insertion sort,5000,0.745861
+reversed,Merge sort,500,0.000362
+reversed,Merge sort,1000,0.000861
+reversed,Merge sort,2000,0.001835
+reversed,Merge sort,5000,0.004837
+reversed,Quicksort,500,0.000245
+reversed,Quicksort,1000,0.000615
+reversed,Quicksort,2000,0.001388
+reversed,Quicksort,5000,0.004354
+reversed,Heap sort,500,0.000535
+reversed,Heap sort,1000,0.001384
+reversed,Heap sort,2000,0.003222
+reversed,Heap sort,5000,0.010210
+reversed,Timsort (built-in),500,0.000003
+reversed,Timsort (built-in),1000,0.000007
+reversed,Timsort (built-in),2000,0.000016
+reversed,Timsort (built-in),5000,0.000051
+nearly sorted,Insertion sort,500,0.000065
+nearly sorted,Insertion sort,1000,0.000403
+nearly sorted,Insertion sort,2000,0.001381
+nearly sorted,Insertion sort,5000,0.011484
+nearly sorted,Merge sort,500,0.000342
+nearly sorted,Merge sort,1000,0.000886
+nearly sorted,Merge sort,2000,0.001767
+nearly sorted,Merge sort,5000,0.006374
+nearly sorted,Quicksort,500,0.000272
+nearly sorted,Quicksort,1000,0.000534
+nearly sorted,Quicksort,2000,0.001298
+nearly sorted,Quicksort,5000,0.003892
+nearly sorted,Heap sort,500,0.000622
+nearly sorted,Heap sort,1000,0.001384
+nearly sorted,Heap sort,2000,0.003269
+nearly sorted,Heap sort,5000,0.010285
+nearly sorted,Timsort (built-in),500,0.000003
+nearly sorted,Timsort (built-in),1000,0.000009
+nearly sorted,Timsort (built-in),2000,0.000018
+nearly sorted,Timsort (built-in),5000,0.000053
